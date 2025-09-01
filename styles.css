@@ -1,0 +1,145 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+
+.header {
+    background-color: #0A001B;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+}
+
+.header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 13px;
+    background-color: #2B69FB;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.header-text {
+    flex: 1;
+    padding-right: 40px;
+    max-width: 60%;
+}
+
+.header-text h1 {
+    margin: 0;
+    font-size: 3em;
+}
+
+.header-text p {
+    margin: 10px 0 0 0;
+    font-size: 1.1em;
+}
+
+.cloud-container {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    max-width: 40%;
+}
+
+.cloud {
+    width: 250px;
+    height: 250px;
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    background: none;
+    border: none;
+}
+
+.cloud img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    position: static;
+    transform: none;
+}
+
+.header::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 50px;
+    background-color: white;
+    border-radius: 50% 50% 0 0;
+    transform: translateY(50%);
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    background-color: white;
+    gap: 20px;
+}
+
+.gallery-item {
+    width: calc(30% - 20px); /* Ajustement pour les marges */
+    aspect-ratio: 1/1.57; /* Rapport d'aspect 1.57 */
+    background-color: black;
+    border-radius: 25px;
+    margin: 0;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+}
+
+.footer {
+    background-color: #0A001B;
+    color: white;
+    text-align: center;
+    padding: 100px;
+    margin-top: 15px;
+    position: relative;
+    z-index: 1;
+}
+
+.footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 50px;
+    background-color: white;
+    border-radius: 0 0 50% 50%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .gallery {
+        justify-content: center;
+    }
+
+    .gallery-item {
+        width: calc(90% - 20px);
+    }
+}
